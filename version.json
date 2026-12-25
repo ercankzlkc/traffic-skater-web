@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "version": "0.0.20",
-  "entry": "assets/game-CATCjz3K.js",
+  "version": "0.0.21",
+  "entry": "assets/game-Cg1vHs5q.js",
   "styles": [
     "assets/game-CtjMcXqB.css"
   ],
   "files": [
     {
-      "path": "assets/game-CATCjz3K.js",
-      "size": 1044135,
-      "sha256": "4263b1d0e9ed51ce0544b7891a6b3d7ea748f75a07b36e007dced6c48a10e625"
+      "path": "assets/game-Cg1vHs5q.js",
+      "size": 1057942,
+      "sha256": "5ea2f465e57ef71f33ffd851202eefce7e904fa71c092ba1705b7f5176e6e747"
     },
     {
       "path": "assets/game-CtjMcXqB.css",

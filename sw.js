@@ -1,4 +1,4 @@
-const assets = ["index.html","skate.svg","assets/index-CIABdcwe.js"], revision = "3e54f10b2407be97b65dce8cb58ca1c09e30c5f610551fff79305983ec541d42"
+const assets = ["index.html","skate.svg","assets/index-CIABdcwe.js"], revision = "0af6398acfa9c7d9b4207acfdb8cef5cdf41b1578e8655bdc3a7c3f13ce41252"
 // release.mjs injects the hashed assets and revision for this browser shell.
 // Actual game code, assets and version.json are managed separately by boot.ts.
 const prefix = 'traffic-skater.shell.' + self.registration.scope
