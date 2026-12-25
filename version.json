@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.25",
-  "entry": "assets/game-BtuwHUrl.js",
+  "version": "0.0.26",
+  "entry": "assets/game-BvOPbGaw.js",
   "styles": [
-    "assets/game-BfCRZBd9.css"
+    "assets/game-CcW2l1RC.css"
   ],
   "files": [
     {
-      "path": "assets/game-BfCRZBd9.css",
-      "size": 219143,
-      "sha256": "3bfd21aef3d9f9e6ed304290acbd68c84a6c62d37cabf3752324af9677f7fea3"
+      "path": "assets/game-BvOPbGaw.js",
+      "size": 1072884,
+      "sha256": "bab15ed8d152ade7c31e4d93fb26af11c8e00fa41e3eda003bf4a8057319b793"
     },
     {
-      "path": "assets/game-BtuwHUrl.js",
-      "size": 1072789,
-      "sha256": "83b55c659caaa77bdea13fa104702d8dd70ef05514b48cbfa9cb1e9c1b04ce71"
+      "path": "assets/game-CcW2l1RC.css",
+      "size": 218878,
+      "sha256": "d49587dc3de08f00ba0281bb9112862fc7995f8b88dc367442916367e598a782"
     },
     {
       "path": "licenses/barlow-condensed.txt",
