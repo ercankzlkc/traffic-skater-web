@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.16",
-  "entry": "assets/game-CyZx-YcL.js",
+  "version": "0.0.17",
+  "entry": "assets/game-ZB_Nucn6.js",
   "styles": [
-    "assets/game-pjPteORZ.css"
+    "assets/game-BRLCLSLU.css"
   ],
   "files": [
     {
-      "path": "assets/game-CyZx-YcL.js",
-      "size": 1024345,
-      "sha256": "3fdd12bea8e1ecddb805a457cdc69ba615b1f2f4586caaf3a0685e663ad32511"
+      "path": "assets/game-BRLCLSLU.css",
+      "size": 212046,
+      "sha256": "800bf983c2de575bc57d1f6a11eec6b08177d34a2cc70d4f66bd45ee6b7b8df9"
     },
     {
-      "path": "assets/game-pjPteORZ.css",
-      "size": 213726,
-      "sha256": "65277ca50840034cdb191b485f92210172f1ce3a3933dbcba1e3d8413c46f01d"
+      "path": "assets/game-ZB_Nucn6.js",
+      "size": 1025242,
+      "sha256": "dd0f2224f0e9145c6f881efc06f1c4a25a19f63e92a6a187eecee552531843e5"
     },
     {
       "path": "licenses/barlow-condensed.txt",
