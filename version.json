@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "version": "0.0.7",
-  "entry": "assets/game-C22ZIRQ9.js",
+  "version": "0.0.8",
+  "entry": "assets/game-D2tTBGD2.js",
   "styles": [
     "assets/game-JascMWfP.css"
   ],
   "files": [
     {
-      "path": "assets/game-C22ZIRQ9.js",
-      "size": 893555,
-      "sha256": "caae98026a05bd111c3351be5ba53c9b6718db14798fa6b0eaf6d8123ff63ecc"
+      "path": "assets/game-D2tTBGD2.js",
+      "size": 900866,
+      "sha256": "9a68581cbb12bb3efcabf71a4bcca31f96b3aa502569ea822fa45c19ec0e479a"
     },
     {
       "path": "assets/game-JascMWfP.css",
