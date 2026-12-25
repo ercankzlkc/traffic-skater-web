@@ -1,7 +1,7 @@
 {
   "format": 1,
   "version": "0.0.4",
-  "entry": "assets/game-BjI4Jhli.js",
+  "entry": "assets/game-Dvtv60DT.js",
   "styles": [
     "assets/game-B4a_wDSH.css"
   ],
@@ -12,9 +12,9 @@
       "sha256": "8aad72488ed273679c71d4f55c9eabf4964dac18d14b254a2491b1381c0b4703"
     },
     {
-      "path": "assets/game-BjI4Jhli.js",
-      "size": 708527,
-      "sha256": "d617e58cfdb2f2ad3b207c82fea6201dc199829bf6452965ef2e3b8a76af2916"
+      "path": "assets/game-Dvtv60DT.js",
+      "size": 710090,
+      "sha256": "21aa8909c319031a10d8018c7286e4fced7d76ced07d2f810ae1f86c4b1d486e"
     },
     {
       "path": "licenses/barlow-condensed.txt",
