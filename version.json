@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.28",
-  "entry": "assets/game-BerSQM94.js",
+  "version": "0.0.29",
+  "entry": "assets/game-6D8WcdBI.js",
   "styles": [
     "assets/game-BdtO2SCG.css"
   ],
   "files": [
     {
+      "path": "assets/game-6D8WcdBI.js",
+      "size": 1089468,
+      "sha256": "aed0ffe64a396cee4f4cb3b3907cc230e0f0cd421e009f92a43c51c352c386ce"
+    },
+    {
       "path": "assets/game-BdtO2SCG.css",
       "size": 218914,
       "sha256": "013ecbde57b8b14410f27209b7018e5310ab75a5da2835b1b2ef64e18eb2a994"
-    },
-    {
-      "path": "assets/game-BerSQM94.js",
-      "size": 1084348,
-      "sha256": "379665bbb3497b4b87c4a098c5d63e3051e2026e0e2f56b0ad1604c0e07f340e"
     },
     {
       "path": "licenses/barlow-condensed.txt",
@@ -55,6 +55,11 @@
       "path": "textures/asphalt.webp",
       "size": 756844,
       "sha256": "cee2805e2208f28e5d5ecfabf811b798a6b8701d2063713dba1eb797007bfc6e"
+    },
+    {
+      "path": "textures/bosphorus.webp",
+      "size": 513754,
+      "sha256": "be297b3d51aba2b9cb0cf9163b5ec15bf182cf9119861a6412b02e1199b9125b"
     },
     {
       "path": "textures/facade.webp",
