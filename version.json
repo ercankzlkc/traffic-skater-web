@@ -1,20 +1,20 @@
 {
   "format": 1,
   "version": "0.0.2",
-  "entry": "assets/game-BXMUOiZP.js",
+  "entry": "assets/game-SbuDAcg8.js",
   "styles": [
-    "assets/game-D4BeLgDv.css"
+    "assets/game-BbeT4cJk.css"
   ],
   "files": [
     {
-      "path": "assets/game-BXMUOiZP.js",
-      "size": 565462,
-      "sha256": "6a5bad5f932511ae54be3ef60aeba236604ac63ec4b1963d04ea243d6aca6108"
+      "path": "assets/game-BbeT4cJk.css",
+      "size": 196726,
+      "sha256": "f9d6a60036fc07055ea66a5d5cd7c0b47ca9a140904c67c6066fe4f949eef3f1"
     },
     {
-      "path": "assets/game-D4BeLgDv.css",
-      "size": 196413,
-      "sha256": "901be4c3ec00110829be810ac0fd0d7bce0f607582ff605eede6d8e2bacbce8f"
+      "path": "assets/game-SbuDAcg8.js",
+      "size": 597384,
+      "sha256": "5d82a40c6dbf8b353318ae37622120f9b17dcb0cd5bec7a8bd96694e4ec4755b"
     },
     {
       "path": "licenses/barlow-condensed.txt",
@@ -38,28 +38,28 @@
     },
     {
       "path": "skate.svg",
-      "size": 200,
-      "sha256": "8ffb041c078f806e06e74eab73e66d5352b39b5abe9e8ba1641990bfc03ac103"
+      "size": 199,
+      "sha256": "581326308b9bc472a515a83a2c38a567f0eac86159705538ee0473ddf270b6f8"
     },
     {
       "path": "textures/asphalt.webp",
-      "size": 896016,
-      "sha256": "1c7e9700a1483533b4cfe03c59685d7c460b4c2a9a9cfcae842cc8379687d679"
+      "size": 756844,
+      "sha256": "cee2805e2208f28e5d5ecfabf811b798a6b8701d2063713dba1eb797007bfc6e"
     },
     {
       "path": "textures/bosphorus.webp",
-      "size": 296946,
-      "sha256": "b23d5fc508bf0c1b583e33d0ea4d5e7f761fb4653ee68ed7abbbdeea7d0a77a5"
+      "size": 513754,
+      "sha256": "be297b3d51aba2b9cb0cf9163b5ec15bf182cf9119861a6412b02e1199b9125b"
     },
     {
       "path": "textures/facade.webp",
-      "size": 84940,
-      "sha256": "b98f7a9197150407e576ab6030fab032f3ecc4546a300189a51892b173421727"
+      "size": 385596,
+      "sha256": "f2690634e8a65c4b73f3583cf7af8fe0b8f7a3b4b4d838e34b04d21d93abe036"
     },
     {
       "path": "textures/foliage.webp",
-      "size": 59206,
-      "sha256": "d24a35ed0fd31ecd4aaa485ac9c6c0149e4586c3688ac3bd123f4f9efa2ca246"
+      "size": 119292,
+      "sha256": "6c7396b84913f7b98546d06d35c24f65d91e84d71dff762066a3ae852eb2f872"
     }
   ]
 }
