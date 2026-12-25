@@ -1,55 +1,55 @@
 {
   "format": 1,
-  "version": "0.0.24",
-  "entry": "assets/game-CUTCqroy.js",
+  "version": "0.0.25",
+  "entry": "assets/game-BtuwHUrl.js",
   "styles": [
-    "assets/game-DIDACYwK.css"
+    "assets/game-BfCRZBd9.css"
   ],
   "files": [
     {
-      "path": "assets/game-CUTCqroy.js",
-      "size": 1066257,
-      "sha256": "3cacb1d9abe5d7404dad563dec3c9271435b840963385f114090844a31d9fa3c"
+      "path": "assets/game-BfCRZBd9.css",
+      "size": 219143,
+      "sha256": "3bfd21aef3d9f9e6ed304290acbd68c84a6c62d37cabf3752324af9677f7fea3"
     },
     {
-      "path": "assets/game-DIDACYwK.css",
-      "size": 218368,
-      "sha256": "0b2747a3684b7b392ce2a3367431a231aec2836b6b991305934064efb1cc41b5"
+      "path": "assets/game-BtuwHUrl.js",
+      "size": 1072789,
+      "sha256": "83b55c659caaa77bdea13fa104702d8dd70ef05514b48cbfa9cb1e9c1b04ce71"
     },
     {
       "path": "licenses/barlow-condensed.txt",
-      "size": 6167,
-      "sha256": "046ee27d8bddc6b6ee08eee53c96dbf3ec1f6df561644e018507dd8ffcb11d31"
+      "size": 6260,
+      "sha256": "d0ae3d490dbfad0a7e1704a6199e0b9ccd44baae2cf0ecbd7d1b32331fe5813a"
     },
     {
       "path": "licenses/barlow.txt",
-      "size": 6014,
-      "sha256": "4877e0c1b66f0b16cc3ebc4801c4def24c06252f618b9229428b20c7387aa0c0"
+      "size": 6107,
+      "sha256": "a7aa8c035fa135a40c5cc13e27fb5c268bf2b5928681e90f2c04513ac857c550"
     },
     {
       "path": "licenses/capacitor.txt",
-      "size": 1075,
-      "sha256": "9c6ebf3e5ab832ba4d5af38f340978e1fedbfee6e3d23662dfdb8917a9d864dd"
+      "size": 1096,
+      "sha256": "c4ea157050ffe2c99bf8ef8ef4ac2e428ad98c17f7cc9530ffa8d30bd0b9a03e"
     },
     {
       "path": "licenses/makehuman.txt",
-      "size": 689,
-      "sha256": "b7d206fc91312e8062af144b00d0799cc15c61eb2334018f9c8e27b632622a96"
+      "size": 701,
+      "sha256": "2f6abc78360dddecca70d7be20127984b9fc21d6dcbe9bfe189a0e8b3c950251"
     },
     {
       "path": "licenses/mocap.txt",
-      "size": 275,
-      "sha256": "1bd86cf9f59d0c6ea18f3d451335fc96d3cd9d04a13c62030e60bb85f7918119"
+      "size": 280,
+      "sha256": "aaef9894180c01cbddd0e10cad7b5cdb37329b4e037c592c3134b73ae7545331"
     },
     {
       "path": "licenses/three.txt",
-      "size": 1081,
-      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      "size": 1102,
+      "sha256": "5d5dad8147523d59bc15cca838ae0bdaae7075230ec49132c551a1d18e7b3412"
     },
     {
       "path": "skate.svg",
-      "size": 199,
-      "sha256": "581326308b9bc472a515a83a2c38a567f0eac86159705538ee0473ddf270b6f8"
+      "size": 201,
+      "sha256": "7f25324bef780e0cb66248b9e8aa83993b306e86188ffb1a56a7b9d9c40015b0"
     },
     {
       "path": "textures/asphalt.webp",
