@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "0.0.30",
-  "entry": "assets/game-Dgu5UGqO.js",
+  "version": "0.0.31",
+  "entry": "assets/game-EkZNhC5r.js",
   "styles": [
     "assets/game-BdtO2SCG.css"
   ],
@@ -12,9 +12,9 @@
       "sha256": "013ecbde57b8b14410f27209b7018e5310ab75a5da2835b1b2ef64e18eb2a994"
     },
     {
-      "path": "assets/game-Dgu5UGqO.js",
-      "size": 1097662,
-      "sha256": "d766a1a10759e08ce6affa5efb688f506abaa3f2973daf77b5dcb8857bd38097"
+      "path": "assets/game-EkZNhC5r.js",
+      "size": 1099920,
+      "sha256": "3cbce875d757d7bd685224d6d7f6592c15915ee16404f73a075d78c1506d1c81"
     },
     {
       "path": "licenses/barlow-condensed.txt",
