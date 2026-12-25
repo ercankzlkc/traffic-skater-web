@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "version": "0.0.2",
+  "entry": "assets/game-BXMUOiZP.js",
+  "styles": [
+    "assets/game-D4BeLgDv.css"
+  ],
+  "files": [
+    {
+      "path": "assets/game-BXMUOiZP.js",
+      "size": 565462,
+      "sha256": "6a5bad5f932511ae54be3ef60aeba236604ac63ec4b1963d04ea243d6aca6108"
+    },
+    {
+      "path": "assets/game-D4BeLgDv.css",
+      "size": 196413,
+      "sha256": "901be4c3ec00110829be810ac0fd0d7bce0f607582ff605eede6d8e2bacbce8f"
+    },
+    {
+      "path": "licenses/barlow-condensed.txt",
+      "size": 6167,
+      "sha256": "046ee27d8bddc6b6ee08eee53c96dbf3ec1f6df561644e018507dd8ffcb11d31"
+    },
+    {
+      "path": "licenses/barlow.txt",
+      "size": 6014,
+      "sha256": "4877e0c1b66f0b16cc3ebc4801c4def24c06252f618b9229428b20c7387aa0c0"
+    },
+    {
+      "path": "licenses/capacitor.txt",
+      "size": 1075,
+      "sha256": "9c6ebf3e5ab832ba4d5af38f340978e1fedbfee6e3d23662dfdb8917a9d864dd"
+    },
+    {
+      "path": "licenses/three.txt",
+      "size": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "skate.svg",
+      "size": 200,
+      "sha256": "8ffb041c078f806e06e74eab73e66d5352b39b5abe9e8ba1641990bfc03ac103"
+    },
+    {
+      "path": "textures/asphalt.webp",
+      "size": 896016,
+      "sha256": "1c7e9700a1483533b4cfe03c59685d7c460b4c2a9a9cfcae842cc8379687d679"
+    },
+    {
+      "path": "textures/bosphorus.webp",
+      "size": 296946,
+      "sha256": "b23d5fc508bf0c1b583e33d0ea4d5e7f761fb4653ee68ed7abbbdeea7d0a77a5"
+    },
+    {
+      "path": "textures/facade.webp",
+      "size": 84940,
+      "sha256": "b98f7a9197150407e576ab6030fab032f3ecc4546a300189a51892b173421727"
+    },
+    {
+      "path": "textures/foliage.webp",
+      "size": 59206,
+      "sha256": "d24a35ed0fd31ecd4aaa485ac9c6c0149e4586c3688ac3bd123f4f9efa2ca246"
+    }
+  ]
+}
