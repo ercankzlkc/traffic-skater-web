@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "0.0.27",
-  "entry": "assets/game-DVm60m_o.js",
+  "version": "0.0.28",
+  "entry": "assets/game-BerSQM94.js",
   "styles": [
     "assets/game-BdtO2SCG.css"
   ],
@@ -12,9 +12,9 @@
       "sha256": "013ecbde57b8b14410f27209b7018e5310ab75a5da2835b1b2ef64e18eb2a994"
     },
     {
-      "path": "assets/game-DVm60m_o.js",
-      "size": 1083366,
-      "sha256": "13aaaf7ad78b61c86d167b1fb951398f207a472aef4c63725ca27c6fcffb170f"
+      "path": "assets/game-BerSQM94.js",
+      "size": 1084348,
+      "sha256": "379665bbb3497b4b87c4a098c5d63e3051e2026e0e2f56b0ad1604c0e07f340e"
     },
     {
       "path": "licenses/barlow-condensed.txt",
