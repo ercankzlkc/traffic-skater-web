@@ -1,0 +1,5 @@
+Motion capture footage by Haley Tuffles
+https://haleytuffles.com/motioncapture
+Source clip: BVH Converted / Objects / SkateFigureStance.bvh
+Permission for personal and commercial use, attribution optional.
+The game uses reduced motion channels retargeted to the skating rig.

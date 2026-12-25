@@ -1,0 +1,12 @@
+Traffic Skater uses the face and ears adapted from the MakeHuman HM08 mesh
+and the bundled caucasian-male-young target. Assets released under CC0 1.0
+Universal, September 2020. No MakeHuman application code is included.
+
+Copyright (C) 2020 Data Collection AB, Joel Palmius and Jonas Hauquier
+Original target copyright (C) 2014 Manuel Bastioni
+
+https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482
+makehuman/data/3dobjs/base.obj
+makehuman/data/targets/macrodetails/caucasian-male-young.target
+https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.md
+https://creativecommons.org/publicdomain/zero/1.0/

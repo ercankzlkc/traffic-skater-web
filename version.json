@@ -1,15 +1,15 @@
 {
   "format": 1,
-  "version": "0.0.6",
-  "entry": "assets/game-CWP5k_RD.js",
+  "version": "0.0.7",
+  "entry": "assets/game-C22ZIRQ9.js",
   "styles": [
     "assets/game-JascMWfP.css"
   ],
   "files": [
     {
-      "path": "assets/game-CWP5k_RD.js",
-      "size": 808361,
-      "sha256": "8552c8d0d2076c0c16c9fbe1ebe004adf223e3c1ad48dd7fc1a66f69146dde43"
+      "path": "assets/game-C22ZIRQ9.js",
+      "size": 893555,
+      "sha256": "caae98026a05bd111c3351be5ba53c9b6718db14798fa6b0eaf6d8123ff63ecc"
     },
     {
       "path": "assets/game-JascMWfP.css",
@@ -30,6 +30,16 @@
       "path": "licenses/capacitor.txt",
       "size": 1075,
       "sha256": "9c6ebf3e5ab832ba4d5af38f340978e1fedbfee6e3d23662dfdb8917a9d864dd"
+    },
+    {
+      "path": "licenses/makehuman.txt",
+      "size": 689,
+      "sha256": "b7d206fc91312e8062af144b00d0799cc15c61eb2334018f9c8e27b632622a96"
+    },
+    {
+      "path": "licenses/mocap.txt",
+      "size": 275,
+      "sha256": "1bd86cf9f59d0c6ea18f3d451335fc96d3cd9d04a13c62030e60bb85f7918119"
     },
     {
       "path": "licenses/three.txt",
