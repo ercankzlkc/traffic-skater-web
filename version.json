@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": "0.0.38",
-  "entry": "assets/game-DHbeFVy4.js",
+  "version": "0.0.39",
+  "entry": "assets/game-DgpjLVVI.js",
   "styles": [
     "assets/game-BuSiW4OQ.css"
   ],
@@ -12,9 +12,9 @@
       "sha256": "b0f92460383ee8cf71417bb69a65e96296588343e55180315b5ad450a538ddb9"
     },
     {
-      "path": "assets/game-DHbeFVy4.js",
-      "size": 1154279,
-      "sha256": "57e876f0dea9d817d58c517259c38ebf20a42b9efae83fab5cea99b7aadbdaba"
+      "path": "assets/game-DgpjLVVI.js",
+      "size": 1162530,
+      "sha256": "7116afb2c7c8ac48ff142acb9bafc71325d2d992c73b782ead7194f0473b6597"
     },
     {
       "path": "audio/bike.mp3",
