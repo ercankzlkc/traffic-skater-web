@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.35",
-  "entry": "assets/game-BKFm1R4r.js",
+  "version": "0.0.36",
+  "entry": "assets/game-BBpxgyIl.js",
   "styles": [
-    "assets/game-D6d4w6UJ.css"
+    "assets/game-ZZZz2vt4.css"
   ],
   "files": [
     {
-      "path": "assets/game-BKFm1R4r.js",
-      "size": 1114888,
-      "sha256": "9341bb9e3870c8150a1c41ef4d7020c495ef1603a4b9898e8d25ccc83aa7d7aa"
+      "path": "assets/game-BBpxgyIl.js",
+      "size": 1119641,
+      "sha256": "c7a66ab9e8ab28e24a7d257589f2e491afec6c9ce02312bf7950831c9d0f5236"
     },
     {
-      "path": "assets/game-D6d4w6UJ.css",
-      "size": 216772,
-      "sha256": "3546c80d3ac4d4f617583ee3090e12f645ec7d6358023249bf0990000dffbd84"
+      "path": "assets/game-ZZZz2vt4.css",
+      "size": 216778,
+      "sha256": "921f5070cce3efd2ab1c061b64a13ea58d7e2321a484f1a3bd4f1bceb904d888"
     },
     {
       "path": "audio/bike.mp3",
@@ -267,6 +267,11 @@
       "sha256": "be297b3d51aba2b9cb0cf9163b5ec15bf182cf9119861a6412b02e1199b9125b"
     },
     {
+      "path": "textures/duck.png",
+      "size": 11998,
+      "sha256": "bf2983d1aa577035bd5acea4e302201c6b144b5042df05cc371c3fd118aed28e"
+    },
+    {
       "path": "textures/facade.webp",
       "size": 385596,
       "sha256": "f2690634e8a65c4b73f3583cf7af8fe0b8f7a3b4b4d838e34b04d21d93abe036"
@@ -278,8 +283,8 @@
     },
     {
       "path": "textures/istanbul.jpg",
-      "size": 261040,
-      "sha256": "2a12f9ece7198e9d547e1b9fab7ee0a5058a56d6b026550a7312a00a874ab031"
+      "size": 26814,
+      "sha256": "33f4a8875a5a8f42df2261dc4749f157fdb1d4f7f84a01b7a634ecfa3b8dd6d0"
     },
     {
       "path": "textures/skates.png",
