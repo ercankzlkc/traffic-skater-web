@@ -1,20 +1,30 @@
 {
   "format": 1,
-  "version": "0.0.31",
-  "entry": "assets/game-EkZNhC5r.js",
+  "version": "0.0.32",
+  "entry": "assets/game-DG3dnDy6.js",
   "styles": [
-    "assets/game-BdtO2SCG.css"
+    "assets/game-CK980aLq.css"
   ],
   "files": [
     {
-      "path": "assets/game-BdtO2SCG.css",
-      "size": 218914,
-      "sha256": "013ecbde57b8b14410f27209b7018e5310ab75a5da2835b1b2ef64e18eb2a994"
+      "path": "assets/game-CK980aLq.css",
+      "size": 219032,
+      "sha256": "0ccbede769020e71d069e5ce47a760411258f26d54e6a1253ac01a53fbe7e395"
     },
     {
-      "path": "assets/game-EkZNhC5r.js",
-      "size": 1099920,
-      "sha256": "3cbce875d757d7bd685224d6d7f6592c15915ee16404f73a075d78c1506d1c81"
+      "path": "assets/game-DG3dnDy6.js",
+      "size": 1109402,
+      "sha256": "483d84a62d73722e62c93ffa57bcbb8a803adee04749252433bfea1785c8819d"
+    },
+    {
+      "path": "audio/sahil.mp3",
+      "size": 361197,
+      "sha256": "5d9080221187906279442528ce0e5ee8677e56813b4c0b788500c415b3734649"
+    },
+    {
+      "path": "audio/vapur.mp3",
+      "size": 121581,
+      "sha256": "bd165884215ac3b398052e3aaf0c8b45f8d92611395706401aa401eed529c5c0"
     },
     {
       "path": "licenses/barlow-condensed.txt",
@@ -30,6 +40,11 @@
       "path": "licenses/capacitor.txt",
       "size": 1096,
       "sha256": "c4ea157050ffe2c99bf8ef8ef4ac2e428ad98c17f7cc9530ffa8d30bd0b9a03e"
+    },
+    {
+      "path": "licenses/elevenlabs.txt",
+      "size": 116,
+      "sha256": "c94cf085ea7d201312b34da0a19a3087b92e12642fa634e9c83d9608bb380c43"
     },
     {
       "path": "licenses/makehuman.txt",
