@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.37",
-  "entry": "assets/game-DkR19cgg.js",
+  "version": "0.0.38",
+  "entry": "assets/game-DHbeFVy4.js",
   "styles": [
-    "assets/game-Dx6W7pFw.css"
+    "assets/game-BuSiW4OQ.css"
   ],
   "files": [
     {
-      "path": "assets/game-DkR19cgg.js",
-      "size": 1137904,
-      "sha256": "2744ffef5d02a81d49e8b09a9c19a6f5ef0dc1a10502a9ec6f805e9072c53ec9"
+      "path": "assets/game-BuSiW4OQ.css",
+      "size": 218827,
+      "sha256": "b0f92460383ee8cf71417bb69a65e96296588343e55180315b5ad450a538ddb9"
     },
     {
-      "path": "assets/game-Dx6W7pFw.css",
-      "size": 218367,
-      "sha256": "bbc7fbcd20aad200c7cb45db0054bbf9ae2ae46fbce8c620400f714e8e333b1e"
+      "path": "assets/game-DHbeFVy4.js",
+      "size": 1154279,
+      "sha256": "57e876f0dea9d817d58c517259c38ebf20a42b9efae83fab5cea99b7aadbdaba"
     },
     {
       "path": "audio/bike.mp3",
@@ -290,6 +290,16 @@
       "path": "textures/istanbul.jpg",
       "size": 26814,
       "sha256": "33f4a8875a5a8f42df2261dc4749f157fdb1d4f7f84a01b7a634ecfa3b8dd6d0"
+    },
+    {
+      "path": "textures/manhattan.jpg",
+      "size": 475195,
+      "sha256": "ee23d18e17d63432feadd50618ed03dac6fbd75484c89949e38c3fb34e866ff6"
+    },
+    {
+      "path": "textures/newyork.jpg",
+      "size": 445659,
+      "sha256": "c12a0ab04ca60e0321bddf8435622a9d8324b095a00acc628d32189212690cb9"
     },
     {
       "path": "textures/skates.png",
