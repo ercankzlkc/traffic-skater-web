@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.36",
-  "entry": "assets/game-BBpxgyIl.js",
+  "version": "0.0.37",
+  "entry": "assets/game-DkR19cgg.js",
   "styles": [
-    "assets/game-ZZZz2vt4.css"
+    "assets/game-Dx6W7pFw.css"
   ],
   "files": [
     {
-      "path": "assets/game-BBpxgyIl.js",
-      "size": 1119641,
-      "sha256": "c7a66ab9e8ab28e24a7d257589f2e491afec6c9ce02312bf7950831c9d0f5236"
+      "path": "assets/game-DkR19cgg.js",
+      "size": 1137904,
+      "sha256": "2744ffef5d02a81d49e8b09a9c19a6f5ef0dc1a10502a9ec6f805e9072c53ec9"
     },
     {
-      "path": "assets/game-ZZZz2vt4.css",
-      "size": 216778,
-      "sha256": "921f5070cce3efd2ab1c061b64a13ea58d7e2321a484f1a3bd4f1bceb904d888"
+      "path": "assets/game-Dx6W7pFw.css",
+      "size": 218367,
+      "sha256": "bbc7fbcd20aad200c7cb45db0054bbf9ae2ae46fbce8c620400f714e8e333b1e"
     },
     {
       "path": "audio/bike.mp3",
@@ -265,6 +265,11 @@
       "path": "textures/bosphorus.webp",
       "size": 513754,
       "sha256": "be297b3d51aba2b9cb0cf9163b5ec15bf182cf9119861a6412b02e1199b9125b"
+    },
+    {
+      "path": "textures/cities.jpg",
+      "size": 536374,
+      "sha256": "43f3bf7b2d216299f804a887800a0b61f7bd8cedc37a4e07441346a98ee3accd"
     },
     {
       "path": "textures/duck.png",
