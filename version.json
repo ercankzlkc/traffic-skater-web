@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "version": "0.0.33",
-  "entry": "assets/game-BDgUBeea.js",
+  "version": "0.0.34",
+  "entry": "assets/game-NZJTDxjx.js",
   "styles": [
-    "assets/game-C5nxUQmO.css"
+    "assets/game-BddauFHT.css"
   ],
   "files": [
     {
-      "path": "assets/game-BDgUBeea.js",
-      "size": 1109720,
-      "sha256": "1accc5f6a1e73aeb8342c3f449feb38b59797ed75765376cde11b93f8f8a4f40"
+      "path": "assets/game-BddauFHT.css",
+      "size": 218959,
+      "sha256": "20a5e421a527079d41891f31a0f64af1fcfbbec34f052eb639380dbf995abc9d"
     },
     {
-      "path": "assets/game-C5nxUQmO.css",
-      "size": 219394,
-      "sha256": "85e45fd8b11b152999b004fc434c1af6d874b65bb027c08916747a0c57520534"
+      "path": "assets/game-NZJTDxjx.js",
+      "size": 1113013,
+      "sha256": "06b3313d7e43eabed64f4274293618cc1308bae87d5a84f00e8ff4f7d2cbf832"
     },
     {
       "path": "audio/bike.mp3",
@@ -32,6 +32,11 @@
       "sha256": "75d4393bca08544c1562328946500c2e9de7907e93183736a36e6784819c2897"
     },
     {
+      "path": "audio/brush.mp3",
+      "size": 20781,
+      "sha256": "0d56baf9c24e79ec9fbf459c8e85bb561b928707fd327185c1a55f40764aa77e"
+    },
+    {
       "path": "audio/bump.mp3",
       "size": 20781,
       "sha256": "43525a50519b21a54ecf9b4dba7a348878935e94574a670e8798cdab683e96e9"
@@ -42,14 +47,19 @@
       "sha256": "5354095c58211aa629251a7fe826c77b9c9f9b01cec34ccfd62178df3f317f9c"
     },
     {
-      "path": "audio/coin.mp3",
-      "size": 20781,
-      "sha256": "5639f65c1b4ab7e607eb7d7e7e778c7796f78caec0dde84df19f9c48aa470ad1"
+      "path": "audio/coast.mp3",
+      "size": 97389,
+      "sha256": "1a4a0dd00c9f5b4575b88c0fd4c9d0d10462a36892c9cad2d33a6afa4db8c3be"
     },
     {
       "path": "audio/cone.mp3",
       "size": 20781,
       "sha256": "c75106f5764715730231c0ae862cbca1689ddad574151e2c2afcb4c7cd8a19f6"
+    },
+    {
+      "path": "audio/dent.mp3",
+      "size": 20781,
+      "sha256": "4aec5ab7829409f22c18e2f78ab64e146c80c8f15600419343482931bcb92ae3"
     },
     {
       "path": "audio/engine.mp3",
@@ -62,9 +72,19 @@
       "sha256": "bc50c1e0e7e27ff62badf4da494a6a36f0091371a4f73f729285d1b078587110"
     },
     {
+      "path": "audio/finish.mp3",
+      "size": 29997,
+      "sha256": "79a94040f0651bb33c65ae0438b25e976d9a89924f0b4d271a65c8d5de5dfd7e"
+    },
+    {
       "path": "audio/glass.mp3",
       "size": 36909,
       "sha256": "05f98c97e98a28ce6ea4c6239b48715871c967588baa9ee150076e471d1f9a73"
+    },
+    {
+      "path": "audio/grain.mp3",
+      "size": 97389,
+      "sha256": "dd94e233d6ac27919f019fd7581bd8905cae3abc5b5649614aa35cbad86e480d"
     },
     {
       "path": "audio/grind.mp3",
@@ -75,6 +95,11 @@
       "path": "audio/gull.mp3",
       "size": 36909,
       "sha256": "7b020703786dc46a8390039891a25c68db7727ce55a2c3362f1694c83f489541"
+    },
+    {
+      "path": "audio/heavy.mp3",
+      "size": 20781,
+      "sha256": "9ded7598f89465106105e437e15bed92ca325af92bb7d8c72df3022948f41a04"
     },
     {
       "path": "audio/hit.mp3",
@@ -112,6 +137,11 @@
       "sha256": "69ab11bd7fc7f259bb6551467d334dfb9b4ca281cfec2b0fdffa734fc5679ee8"
     },
     {
+      "path": "audio/plant.mp3",
+      "size": 20781,
+      "sha256": "198e9e5b47515a60c4033120317053cbce86b2c4f10d1b779f09965aac0fa227"
+    },
+    {
       "path": "audio/rain.mp3",
       "size": 73197,
       "sha256": "5f1433d44c251aaa373ef2011224d864261d8a833d7a6982b15c152e1993b26e"
@@ -122,9 +152,24 @@
       "sha256": "3c59b2ddc3a00b514d2719f65e6defca32592dd086b402108bc6e0e2f5c7cf71"
     },
     {
+      "path": "audio/record.mp3",
+      "size": 29997,
+      "sha256": "9a45d95f520f9105f83df2c4dad646453c3cf38ee2dbf3dce7151c2039e04ba0"
+    },
+    {
+      "path": "audio/roll.mp3",
+      "size": 97389,
+      "sha256": "a32d3f373c6ffca1dc7fab607ae4e6e9e40dc4c3d7fb0b18e3f38e1f67fe5e98"
+    },
+    {
       "path": "audio/sahil.mp3",
       "size": 361197,
       "sha256": "5d9080221187906279442528ce0e5ee8677e56813b4c0b788500c415b3734649"
+    },
+    {
+      "path": "audio/score.mp3",
+      "size": 29997,
+      "sha256": "b5663303ceb128309fde8bbd49050e1df174c0a4f25cc1c1a0aff6598f4f7162"
     },
     {
       "path": "audio/splash.mp3",
@@ -135,6 +180,11 @@
       "path": "audio/step.mp3",
       "size": 20781,
       "sha256": "35ddddee2c07923cc2ec086bf022846f4dc5468721e8aeedb7bba191cc65a6c8"
+    },
+    {
+      "path": "audio/stride.mp3",
+      "size": 20781,
+      "sha256": "9612ca3d004a85b6e88958ff457cd48e0786070b4c42ff6ff2957c2a64eab76c"
     },
     {
       "path": "audio/tap.mp3",
@@ -160,11 +210,6 @@
       "path": "audio/wet.mp3",
       "size": 73197,
       "sha256": "eb09c6eeacf5a285ec34bdea8552b3bdf3855a71c7506037569906290fb05aaf"
-    },
-    {
-      "path": "audio/wheels.mp3",
-      "size": 73197,
-      "sha256": "a54d90492b36ce71a7a62823f7cb44f3d7518ee9414237544820b10b9435e4db"
     },
     {
       "path": "audio/wind.mp3",
@@ -220,11 +265,6 @@
       "path": "textures/bosphorus.webp",
       "size": 513754,
       "sha256": "be297b3d51aba2b9cb0cf9163b5ec15bf182cf9119861a6412b02e1199b9125b"
-    },
-    {
-      "path": "textures/controls.png",
-      "size": 893736,
-      "sha256": "6a8ebf1b0fb0ce5b4fa2c20e888909b5268ea97478b4d322a1d3a972652fc848"
     },
     {
       "path": "textures/facade.webp",
